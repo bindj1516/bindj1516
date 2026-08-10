@@ -62,7 +62,7 @@ Analyzed a Netflix dataset and created visualizations to explore content distrib
 Python | OpenCV | AI/ML
 An AI-based attendance system using face recognition for automatic attendance recording.
 
-4. AI Video-to-Text Transcription--
+4.AI Video-to-Text Transcription--
 
 Python | Speech Recognition
 A Python-based project that converts speech from video/audio into text using speech recognition technologies.
