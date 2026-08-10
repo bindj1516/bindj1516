@@ -96,7 +96,7 @@ TRANING--
 - Web Development (.NET) —  Techpile Technologies Pvt. Ltd., 2025
 
 CERTIFICATIONS--
-- Foundation of Artificial Intelligence — NIELIT
+- Foundation of Artificial Intelligence — NIELIT Gorakhpur
 - ASP.NET Core MVC Training
 - Personality Development Course
 
